@@ -1,0 +1,203 @@
+
+
+@{
+
+    ViewData["Title"] = "My Tea - Trà sữa trực tuyến";
+
+}
+
+<style>
+
+    body {
+
+        margin: 0;
+
+        font-family: Arial, sans-serif;
+
+        background: #fff8f0;
+
+        color: #49352b;
+
+    }
+
+    header {
+
+        background: #8b5e3c;
+
+        color: white;
+
+        padding: 22px;
+
+        text-align: center;
+
+    }
+
+    header h1 {
+
+        margin: 0;
+
+        font-size: 32px;
+
+    }
+
+    .banner {
+
+        text-align: center;
+
+        padding: 35px 15px;
+
+        background: #f5dfc8;
+
+    }
+
+    .banner h2 {
+
+        color: #75472d;
+
+    }
+
+    .products {
+
+        display: grid;
+
+        grid-template-columns:
+
+            repeat(auto-fit, minmax(150px, 1fr));
+
+        gap: 18px;
+
+        padding: 20px;
+
+    }
+
+    .product {
+
+        background: white;
+
+        padding: 15px;
+
+        border-radius: 15px;
+
+        text-align: center;
+
+        box-shadow: 0 2px 8px #ddd;
+
+    }
+
+    .product img {
+
+        width: 100%;
+
+        height: 140px;
+
+        object-fit: cover;
+
+        border-radius: 12px;
+
+    }
+
+    .price {
+
+        color: #b65d36;
+
+        font-weight: bold;
+
+    }
+
+    button {
+
+        background: #8b5e3c;
+
+        color: white;
+
+        border: none;
+
+        padding: 10px 16px;
+
+        border-radius: 8px;
+
+    }
+
+    footer {
+
+        text-align: center;
+
+        padding: 20px;
+
+        background: #8b5e3c;
+
+        color: white;
+
+    }
+
+</style>
+
+<header>
+
+    <h1>🧋 MY TEA</h1>
+
+    <p>Trà sữa ngon - Niềm vui mỗi ngày</p>
+
+</header>
+
+<section class="banner">
+
+    <h2>Chào mừng đến với My Tea!</h2>
+
+    <p>Thưởng thức những ly trà sữa thơm ngon.</p>
+
+</section>
+
+<h2 style="text-align:center">MENU TRÀ SỮA</h2>
+
+<section class="products">
+
+    <div class="product">
+
+        <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?w=400"
+
+             alt="Trà sữa trân châu">
+
+        <h3>Trà sữa trân châu</h3>
+
+        <p class="price">30.000đ</p>
+
+        <button>Đặt hàng</button>
+
+    </div>
+
+    <div class="product">
+
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400"
+
+             alt="Trà sữa matcha">
+
+        <h3>Trà sữa Matcha</h3>
+
+        <p class="price">35.000đ</p>
+
+        <button>Đặt hàng</button>
+
+    </div>
+
+    <div class="product">
+
+        <img src="https://images.unsplash.com/photo-1525385133512-2f3bdd039054?w=400"
+
+             alt="Trà sữa">
+
+        <h3>Trà sữa truyền thống</h3>
+
+        <p class="price">25.000đ</p>
+
+        <button>Đặt hàng</button>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 My Tea - Website bán trà sữa trực tuyến</p>
+
+</footer>
