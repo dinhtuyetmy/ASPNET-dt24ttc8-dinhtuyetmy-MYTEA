@@ -1,0 +1,18 @@
+using Microsoft.EntityFrameworkCore;
+using MyTea.Models;
+
+namespace MyTea.Data
+{
+    public class MyTeaContext : DbContext
+    {
+        public MyTeaContext(DbContextOptions<MyTeaContext> options)
+            : base(options)
+        {
+        }
+
+        public DbSet<Product> Products { get; set; }
+        public DbSet<Customer> Customers { get; set; }
+        public DbSet<Order> Orders { get; set; }
+        public DbSet<OrderDetail> OrderDetails { get; set; }
+    }
+}
